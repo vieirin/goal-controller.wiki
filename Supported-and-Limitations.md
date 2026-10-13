@@ -38,7 +38,7 @@
 
 **Definition pool**
 - Only the open model is indexed, as one document.
-- Goal-model structure (a parent's scoped ids, notation children) is being added (issue #87). Ids scoped by their goal already work in the editors.
+- Goal-model structure (scoped ids, notation children as references) landed in #90; references between elements beyond parent/children are not modelled.
 - Imports and shadowing precedence are not modelled.
 
 **Projects**
@@ -51,4 +51,4 @@
 
 ## Where the open items are tracked
 
-Issues on the repository: #86 (definition-pool follow-ups), #87 (goal-model structure), #58 (native numbers and `!=` in assertions for every dialect), #28 (stress-test dialects and what the framework is missing for each).
+Issues on the repository: #86 (definition-pool follow-ups), #58 (native numbers and `!=` in assertions for every dialect), #28 (stress-test dialects and what the framework is missing for each).
