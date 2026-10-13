@@ -14,7 +14,8 @@
 | install and run it locally | [Getting Started](Getting-Started) |
 | know what each engine reads and writes | [Engines](Engines) |
 | write a model in the notation | [Goal Language](Goal-Language) |
-| do a specific task (generate, convert, open a project, add an engine) | [How-To](How-To) |
+| do a specific task (generate, convert, open a project) | [How-To](How-To) |
+| add an engine, step by step with code | [Tutorial: a toy engine](Tutorial-A-Toy-Engine) |
 | open an existing example | [Examples](Examples) |
 | understand cross-file checks, go-to-definition, rename | [Definition Pool](Definition-Pool) |
 | know what is and isn't supported | [Supported and Limitations](Supported-and-Limitations) |

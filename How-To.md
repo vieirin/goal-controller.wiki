@@ -31,8 +31,6 @@ Open the model in the workbench, pick the mode in **Model settings**, and read t
 - **Safari, Firefox**: the workbench keeps the project in browser storage; use zip import and export to move it.
 - **A single model file** is an implicit project; it becomes a `project.json` project when you add a second file (a resource, an output).
 
-`project.json`:
-
 `project.json` (this is `examples/projects/medicine-delivery`'s; `options` and `outputs` entries are optional, and saved outputs live under `out/`):
 
 ```json
@@ -96,7 +94,7 @@ pnpm --filter @goal-controller/lib generate:hddl            # HDDL
 
 ## Add an engine
 
-The guide is `packages/dialect/docs/adding-an-engine.md`. In outline:
+Step by step with code: [Tutorial: a toy engine](Tutorial-A-Toy-Engine). The repo's guide is `packages/dialect/docs/adding-an-engine.md`. In outline:
 
 1. **Definition** (`engines/<engine>/definition.ts`): element kinds, operators and constructs, properties with value types, checks by name, project resources. This drives the palette, inspector and Notation view.
 2. **Mapper**: `createEngineMapper({ dialect, allowedGoalKeys, allowedTaskKeys, mapGoalProps, mapTaskProps, afterCreationMapper })` turns custom properties into typed fields.

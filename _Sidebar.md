@@ -5,6 +5,7 @@
 - [Getting Started](Getting-Started)
 - [How-To](How-To)
 - [Examples](Examples)
+- [Tutorial: a toy engine](Tutorial-A-Toy-Engine)
 
 **Reference**
 

@@ -73,4 +73,4 @@ A model is valid *for an engine* when it passes the engine's definition: allowed
 
 ## Adding an engine
 
-The step-by-step guide, with the three engine patterns (properties-only like SLEEC, notation like EdgeV2, dialect like piStar-ext), is `packages/dialect/docs/adding-an-engine.md` in the repo. The short version is in [How-To](How-To#add-an-engine).
+The step-by-step guide, with the three engine patterns (properties-only like SLEEC, notation like EdgeV2, dialect like piStar-ext), is `packages/dialect/docs/adding-an-engine.md` in the repo. A worked example with code: [Tutorial: a toy engine](Tutorial-A-Toy-Engine).
