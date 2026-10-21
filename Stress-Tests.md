@@ -13,7 +13,7 @@ Each page below is written as an experiment: what was asked, the instruments, ho
 | [Tropos4AS](Stress-Test-Tropos4AS) | Tropos4AS (AAMAS 2009): the goal lifecycle and the paper's trace | `tropos4as` | `pnpm stress:tropos4as` | [#136](https://github.com/vieirin/goal-controller/issues/136), [#134](https://github.com/vieirin/goal-controller/issues/134), [#139](https://github.com/vieirin/goal-controller/issues/139) |
 | [Contextual goal models](Stress-Test-CGM) | Contextual goal models (REJ 2010, IST 2013): the papers' results, RE-Context's DLV encoding | `cgm` | `pnpm stress:cgm` | [#153](https://github.com/vieirin/goal-controller/issues/153), [#151](https://github.com/vieirin/goal-controller/issues/151), [#157](https://github.com/vieirin/goal-controller/issues/157) |
 
-The implementation issues carry the [`stress-done`](https://github.com/vieirin/goal-controller/issues?q=label%3Astress-done) label. Each round also has an open plan-and-decision-log issue and a results issue, kept as the record. The umbrella issue is [#28](https://github.com/vieirin/goal-controller/issues/28).
+The implementation issues carry the [`stress-done`](https://github.com/vieirin/goal-controller/issues?q=label%3Astress-done) label. Each round also has a plan-and-decision-log issue and a results issue, closed once its page was written and kept as the record. The umbrella issue is [#28](https://github.com/vieirin/goal-controller/issues/28).
 
 ## How a round is run
 
