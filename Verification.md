@@ -29,6 +29,8 @@ The harness exposed eleven classes of encoding defects that "the model compiles"
 
 ## GODA parity with upstream
 
+The full experiment, with results and findings, is [Stress test: GODA-MDP](Stress-Test-GODA-MDP). The other frameworks' rounds are listed under [Stress tests](Stress-Tests).
+
 `pnpm stress:goda` fetches pistarGODA-MDP at a pinned commit, runs the seven example models through the GODA engine and compares: the MDP whitespace-normalised, the PCTL files byte for byte, `eval_formula.sh` as a set, the evaluated formulas, and a build with Storm or PRISM when one is on `PATH`. The other engines are compared against a snapshot baseline so a GODA change can't regress them. Results go to `.cache/goda/results/SUMMARY.md`. Note: the script's `SUPPORTED` list and README still mark Fragmented and BSN as expected failures from before their fixes landed, while the GODA design note records both as byte for byte; the script's list is the stale one.
 
 ## Definition-pool oracle
