@@ -6,6 +6,7 @@
 - [How-To](How-To)
 - [Examples](Examples)
 - [Tutorial: a toy engine](Tutorial-A-Toy-Engine)
+- [Guia de estudo (pt-BR)](Guia-de-estudo-MDA-e-sleec-kaos)
 
 **Reference**
 

@@ -16,6 +16,7 @@
 | write a model in the notation | [Goal Language](Goal-Language) |
 | do a specific task (generate, convert, open a project) | [How-To](How-To) |
 | add an engine, step by step with code | [Tutorial: a toy engine](Tutorial-A-Toy-Engine) |
+| study MDA and metamodelling on the way to defining a KAOS-based SLEEC model (students, in Portuguese) | [Guia de estudo: da MDA ao seu próprio modelo](Guia-de-estudo-MDA-e-sleec-kaos) |
 | open an existing example | [Examples](Examples) |
 | understand cross-file checks, go-to-definition, rename | [Definition Pool](Definition-Pool) |
 | know what is and isn't supported | [Supported and Limitations](Supported-and-Limitations) |
